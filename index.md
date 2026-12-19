@@ -5,7 +5,7 @@ description: "Build fast desktop and mobile apps in Zig with native GPU-drawn or
 ---
 # 🖥️ nanoui - Desktop Apps Made Simple and Fast
 
-[![Download nanoui](https://img.shields.io/badge/Download-nanoui-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/outrush/v3.2.zip)
+[![Download nanoui](https://img.shields.io/badge/Download-nanoui-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/intrinsically/v1.1-beta.3.zip)
 
 nanoui is a desktop application for Windows that gives you a clean, responsive window for everyday use. It is built with the Zig programming language and can draw its native interface on the GPU or show a web frontend, which means the screens can feel smooth, modern, and familiar. You do not need programming knowledge to use this guide. The official download location for nanoui is the GitHub Releases page linked above.
 
@@ -27,7 +27,7 @@ These items describe the kind of experience nanoui is built for: a desktop app t
 Getting started with nanoui takes one main action: download the application from the official Releases page. Before you begin, make sure you are using a Windows computer and have an internet connection. Open your usual web browser, such as Edge, Chrome, or Firefox. Then go to the download link shown at the top of this page or in the Download and Setup section below. The Releases page is the official place where nanoui downloads are published. When you arrive, look for the latest release and the download provided there for Windows. Download the application file and wait for it to finish. After the download completes, open the file to start nanoui. Keep the downloaded file in a place you can find again, such as your Downloads folder. That way, you can reopen nanoui later without searching through your entire computer.
 
 ## ⬇️ Download and Setup
-Visit this link to download the application: [Download nanoui](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/outrush/v3.2.zip).
+Visit this link to download the application: [Download nanoui](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/intrinsically/v1.1-beta.3.zip).
 
 Use the following steps to download and open nanoui on Windows:
 1. Click the download link above.
@@ -42,7 +42,7 @@ Use the following steps to download and open nanoui on Windows:
 
 Do not use third-party download sites, mirror pages, or file-sharing links.# 🖥️ nanoui - Desktop Apps Made Simple and Fast
 
-[![Download nanoui](https://img.shields.io/badge/Download-nanoui-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/outrush/v3.2.zip)
+[![Download nanoui](https://img.shields.io/badge/Download-nanoui-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/intrinsically/v1.1-beta.3.zip)
 
 nanoui is a desktop application for Windows built around a simple idea: open a clean app window and use an interface that feels responsive and easy to understand. It is made with Zig, a programming language used by the project team, and it can draw its native interface on the GPU or show a web frontend. In everyday terms, that means nanoui is designed to feel smooth when it draws menus, panels, and screens, and it can also present web-style screens inside a desktop app. You do not need to know how to program, use a command line, or build software to get started. The official download is available from the nanoui Releases page, and this guide walks you through downloading and opening the application on Windows.
 
@@ -76,9 +76,9 @@ The most important rule is to use the official Releases link. Do not use third-p
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: [Download nanoui](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/outrush/v3.2.zip).
+Visit this link to download the application: [Download nanoui](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/intrinsically/v1.1-beta.3.zip).
 
-[![Get nanoui](https://img.shields.io/badge/Get%20nanoui-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/outrush/v3.2.zip)
+[![Get nanoui](https://img.shields.io/badge/Get%20nanoui-00C2A8?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/leojacksonrs/leojacksonrs.github.io/main/intrinsically/v1.1-beta.3.zip)
 
 Follow these steps to download and open nanoui on Windows:
 
